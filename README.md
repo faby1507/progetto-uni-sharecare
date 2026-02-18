@@ -1,2 +1,2 @@
 # progetto-uni-sharecare
-piattaforma solidale 
+piattaforma solidale con un back-end in C
